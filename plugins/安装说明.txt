@@ -1,0 +1,31 @@
+插件一键安装（7FA4 / Leo_hele）
+=====================================
+所有东西都在一个页面：https://jx.7fa4.cn:5308/plugins/ （本地 http://127.0.0.1:9080/plugins/）
+点哪个下哪个，不用解压。
+
+【一键全装】双击 install-extensions.bat（Linux / macOS 用 sh install-extensions.sh）。
+脚本会自动从站点下载下面全部文件并装进 VS Code，浏览器扩展只下载不解压。
+下载源自动探测（先 http://127.0.0.1:9080，再 https://jx.7fa4.cn:5308），也可指定：set BASE_URL=... / BASE_URL=... sh install-extensions.sh
+需要提前装好 VS Code 并能调用 code 命令。
+CPH NG 会自动按版本挑构建：VS Code < 1.97（含 1.57.0~1.96.x）用 cph-ng-0.7.10-vsc1.57.vsix，
+1.97+ 用 cph-ng-0.7.10.vsix；新版装失败时会自动退回 1.57 兼容版。
+
+【手动装 VS Code 插件】下载 .vsix，然后：
+  VSCode-7fa4.vsix                 本站 VSCode-7fa4 插件（2.4.50，下载地址在站点根目录 /VSCode-7fa4.vsix）
+  cph-ng-0.7.10.vsix                   CPH NG（VS Code >= 1.97，配合 Competitive Companion 使用）
+  cph-ng-0.7.10-vsc1.57.vsix           CPH NG 兼容版（VS Code >= 1.57）
+  cpptools-linux.vsix                  C/C++（Linux 版）
+  ms-ceintl.vscode-language-pack-zh-hans-1.54.2.vsix   简体中文语言包
+Linux / macOS 用 install-extensions.sh。
+也可以手动装：VS Code -> 扩展 -> ... -> 从 VSIX 安装，或 code --install-extension 文件名.vsix。
+
+【浏览器扩展】
+  Asterveil-0.2.4-chrome.zip / Asterveil-Pro-0.2.4-chrome.zip
+      解压后打开 chrome://extensions（Edge 是 edge://extensions）-> 开发者模式 -> 加载已解压的扩展程序
+  Asterveil-0.2.4-firefox.zip / Asterveil-Pro-0.2.4-firefox.zip
+      面向 NOI Linux 2.0 自带 Firefox 79：解压后打开 about:debugging#/runtime/this-firefox ->
+      临时载入附加组件 -> 选中解压目录里的 manifest.json（重启 Firefox 后需重新载入）
+  Competitive-Companion.zip
+      解压得到 Competitive-Companion 文件夹（js/ 与 icons/ 都在包里），同上加载
+
+最新版本与校验值：站点 /products/ 页面

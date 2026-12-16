@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Leo_hele 的插件一键安装：VSCode-7fa4、CPH-NG、C/C++、中文语言包与浏览器扩展合集。">
+    <meta name="theme-color" content="#07090d">
+    <link rel="icon" href="/icon.png">
+    <title>插件一键安装 - Leo_hele</title>
+    <link rel="stylesheet" href="/site.css">
+    <style>
+        .wrap { max-width: 920px; margin: 0 auto; padding: 34px 20px 64px; }
+
+        .page-title {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin: 0 0 6px;
+            font-size: 26px;
+            font-weight: 600;
+            background: linear-gradient(92deg, #eef4ff, #9cc4ff 55%, #c9aaff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: riseIn 0.5s var(--ease) both;
+        }
+
+        .page-title img { width: 24px; height: 24px; border-radius: 6px; }
+
+        .sub { color: var(--muted); font-size: 13px; margin: 0 0 22px; animation: riseIn 0.5s var(--ease) 0.05s both; }
+
+        .card { margin-bottom: 14px; }
+        .card:nth-child(1) { animation-delay: 0.10s; }
+        .card:nth-child(2) { animation-delay: 0.16s; }
+        .card:nth-child(3) { animation-delay: 0.22s; }
+        .card:nth-child(4) { animation-delay: 0.28s; }
+
+        .desc { color: var(--muted); font-size: 13px; margin: 0 0 12px; }
+
+        .btn-row { display: flex; flex-wrap: wrap; gap: 10px; }
+
+        .big-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 16px;
+            border: 1px solid rgba(106, 168, 255, 0.35);
+            border-radius: 10px;
+            background: linear-gradient(120deg, rgba(106, 168, 255, 0.16), rgba(106, 168, 255, 0.04));
+            font-size: 14px;
+            transition: border-color 0.16s, transform 0.16s var(--ease);
+        }
+
+        .big-btn:hover { border-color: var(--accent); transform: translateY(-1px); text-decoration: none; }
+
+        .links { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+
+        .links a {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 12px;
+            padding: 9px 12px;
+            border: 1px solid transparent;
+            border-radius: 9px;
+            background: rgba(255, 255, 255, 0.025);
+            transition: background 0.16s, border-color 0.16s, transform 0.16s var(--ease);
+        }
+
+        .links a:hover {
+            background: var(--accent-soft);
+            border-color: rgba(106, 168, 255, 0.3);
+            transform: translateX(3px);
+            text-decoration: none;
+        }
+
+        .links small { color: var(--muted); font-size: 12px; text-align: right; }
+
+        .steps { margin: 0; padding-left: 20px; color: var(--muted); font-size: 13px; line-height: 1.75; }
+        .steps b { color: #cfd8e6; font-weight: 500; }
+
+        .back { margin-top: 34px; font-size: 13px; }
+
+        @media (max-width: 600px) {
+            .wrap { padding: 24px 14px 48px; }
+            .card { padding: 18px; }
+            .page-title { font-size: 22px; }
+            .links a { flex-direction: column; gap: 2px; }
+            .links small { text-align: left; }
+        }
+    </style>
+</head>
+<body>
+<div class="wrap">
+    <h1 class="page-title"><img src="/icon.png" alt="">插件一键安装</h1>
+    <p class="sub">VS Code 插件与浏览器扩展都在这一个页面里，点哪个下哪个；想批量装就双击 <code>install-extensions.bat</code>。</p>
+
+    <section class="card">
+        <h2>批量安装</h2>
+        <p class="desc">下载下面任一脚本并运行即可：它会自动从站点下载<strong>全部</strong>插件（VS Code 插件直接安装，浏览器扩展只下载到当前目录），不用先手动下载 vsix。前提是装好 VS Code 且能调用 <code>code</code> 命令。CPH NG 会按你的 VS Code 版本自动选构建：<strong>低于 1.97（含 1.57.0）用兼容版</strong>，否则用新版。</p>
+        <div class="btn-row">
+            <a class="big-btn" href="/plugins/install-extensions.bat" download>install-extensions.bat（Windows）</a>
+            <a class="big-btn" href="/plugins/install-extensions.sh" download>install-extensions.sh（Linux / macOS）</a>
+        </div>
+        <ul class="links" style="margin-top:12px">
+            <li><a href="/plugins/安装说明.txt" download>安装说明.txt <small>纯文本 · 手动装的步骤也写在里面</small></a></li>
+        </ul>
+    </section>
+
+    <section class="card">
+        <h2>VS Code 插件</h2>
+        <ul class="links">
+            <li><a href="/VSCode-7fa4.vsix" download>VSCode-7fa4 <small>2.4.50 · 本站插件</small></a></li>
+            <li><a href="https://github.com/Leo-hele/vscode-7fa4" target="_blank" rel="noopener">VSCode-7fa4 源码 / 反馈 <small>GitHub</small></a></li>
+            <li><a href="/plugins/cph-ng-0.7.10.vsix" download>CPH NG <small>0.7.10 · 3.6 MB · VS Code ≥ 1.97</small></a></li>
+            <li><a href="/plugins/cph-ng-0.7.10-vsc1.57.vsix" download>CPH NG（兼容版） <small>0.7.10 · 3.6 MB · VS Code ≥ 1.57</small></a></li>
+            <li><a href="/plugins/cpptools-linux.vsix" download>C/C++ (Linux) <small>23.4 MB</small></a></li>
+            <li><a href="/plugins/ms-ceintl.vscode-language-pack-zh-hans-1.54.2.vsix" download>简体中文语言包 <small>1.54.2 · 298 KB</small></a></li>
+        </ul>
+    </section>
+
+    <section class="card">
+        <h2>浏览器扩展</h2>
+        <ul class="links">
+            <li><a href="/Asterveil-0.2.4-chrome.zip" download>Asterveil <small>0.2.4 · Chrome / Edge</small></a></li>
+            <li><a href="/Asterveil-Pro-0.2.4-chrome.zip" download>Asterveil Pro <small>0.2.4 · Chrome / Edge</small></a></li>
+            <li><a href="/Asterveil-0.2.4-firefox.zip" download>Asterveil <small>0.2.4 · Firefox 79+ / NOI Linux</small></a></li>
+            <li><a href="/Asterveil-Pro-0.2.4-firefox.zip" download>Asterveil Pro <small>0.2.4 · Firefox 79+ / NOI Linux</small></a></li>
+            <li><a href="/plugins/Competitive-Companion.zip" download>Competitive Companion <small>zip · 573 KB · 解压后加载</small></a></li>
+        </ul>
+    </section>
+
+    <section class="card">
+        <h2>怎么用</h2>
+        <ol class="steps">
+            <li><b>VS Code 插件</b>：点上面的 vsix 直接下载 → 扩展视图右上角 <b>…</b> → <b>从 VSIX 安装</b>；或命令行 <code>code --install-extension 文件名.vsix</code>。</li>
+            <li><b>一键全装</b>：双击 <code>install-extensions.bat</code>（Linux/macOS 执行 <code>sh install-extensions.sh</code>），脚本会自动下载全部插件并装好；下载源自动探测，也可用 <code>BASE_URL=…</code> 指定。</li>
+            <li><b>浏览器扩展</b>：zip 解压成文件夹 → 打开 <code>chrome://extensions</code>（Edge 是 <code>edge://extensions</code>）→ 打开右上角<b>开发者模式</b> → <b>加载已解压的扩展程序</b> → 选中该文件夹。</li>
+            <li><b>Firefox（NOI Linux 2.0）</b>：Firefox 版 zip 解压成文件夹 → 地址栏打开 <code>about:debugging#/runtime/this-firefox</code> → <b>临时载入附加组件</b> → 选中解压目录里的 <code>manifest.json</code>（重启 Firefox 后需重新载入）。</li>
+            <li><b>Competitive Companion</b>：下载 <code>Competitive-Companion.zip</code> → 解压得到 <code>Competitive-Companion</code> 文件夹（<code>js/</code>、<code>icons/</code> 结构已在包内）→ 用「加载已解压的扩展程序」选中它。</li>
+            <li><b>版本更新</b>：插件最新版与校验值看 <a href="/products/">产品下载</a>；本页版本号可能滞后，以那里的为准。</li>
+        </ol>
+    </section>
+
+    <p class="back"><a href="/">← 返回首页</a></p>
+</div>
+</body>
+</html>
